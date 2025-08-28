@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796471509740",
+    "project_id": "mensajespositivos-114d7",
+    "storage_bucket": "mensajespositivos-114d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796471509740:android:beced8c437b850e071dbc9",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDechbE0CCLRQYQwdN2h_k_6q1DsHdOO2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
